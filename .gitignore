@@ -1,7 +1,7 @@
 node_modules/
 dist/
-output/*.mp4
 output/scene1_test.mp4
 output/video_clean.mp4
+output/test_intro.mp4
 .DS_Store
 *.log
