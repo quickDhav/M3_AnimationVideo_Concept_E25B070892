@@ -1,0 +1,22 @@
+{
+  "name": "m3-secant-to-tangent",
+  "version": "1.0.0",
+  "description": "M3 Linear Algebra and Calculus IA — From Secant to Tangent: Understanding Derivatives Visually",
+  "scripts": {
+    "start": "npx remotion studio",
+    "build": "npx remotion render SecantToTangent out/video.mp4",
+    "render": "npx remotion render SecantToTangent output/SecantToTangent_Final.mp4 --codec h264",
+    "render-preview": "npx remotion render SecantToTangent output/SecantToTangent_Preview.mp4 --codec h264 --every-nth-frame 2",
+    "storyboard": "python3 scripts/generate_storyboard.py"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.242",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.242"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "typescript": "^5.6.3"
+  }
+}

@@ -1,0 +1,165 @@
+NARRATION SCRIPT
+================
+"From Secant to Tangent: Understanding Derivatives Visually"
+
+Total duration: ~5 minutes (300 seconds)
+Pacing: Measured, clear, educational tone. Pauses between key ideas.
+
+
+=== SCENE 1 — HOOK (0:00–0:35) ===
+
+[0:00–0:04]
+Imagine you're driving along a winding road.
+
+[0:05–0:09]
+Your speedometer shows your speed at this exact moment.
+
+[0:10–0:15]
+But how does mathematics capture that precise, instantaneous speed?
+
+[0:16–0:22]
+How can we find the exact slope of a curve... at just one point?
+
+[0:23–0:28]
+This is a parabola. Two points on it are connected by a straight line — a secant.
+
+[0:29–0:35]
+What happens as these two points get closer and closer together?
+
+
+=== SCENE 2 — CONCEPT INTRODUCTION (0:35–1:10) ===
+
+[0:35–0:40]
+A derivative measures how a function changes at any given point.
+
+[0:41–0:46]
+Think of it as the instantaneous rate of change — the slope at a single moment.
+
+[0:47–0:52]
+A secant line passes through two points on a curve, giving the average rate of change.
+
+[0:53–0:58]
+A tangent line just touches the curve at one point, giving the instantaneous rate of change.
+
+[0:59–1:04]
+Let's explore this with one of the simplest curves: f of x equals x squared.
+
+[1:05–1:10]
+We'll see how the secant line transforms into the tangent line through limits.
+
+
+=== SCENE 3 — VISUAL INTUITION (1:10–2:00) ===
+
+[1:10–1:15]
+Here's our parabola: f of x equals x squared.
+
+[1:16–1:22]
+Let's fix a point A at (1, 1) on the curve.
+
+[1:23–1:28]
+And place another point B at (1 + h, (1+h) squared), where h is a positive number.
+
+[1:29–1:35]
+The orange secant line connects A and B, with slope equal to the average rate of change.
+
+[1:36–1:43]
+Now watch what happens as h gets smaller — as B slides closer to A.
+
+[1:44–1:51]
+The secant line rotates... it's approaching a specific position.
+
+[1:52–1:56]
+That limiting position is the tangent line — shown in green. Its slope is the derivative.
+
+[1:57–2:00]
+Notice: we never let h equal zero. We observe the trend as h approaches zero.
+
+
+=== SCENE 4 — WORKED MATHEMATICAL EXAMPLE (2:00–3:20) ===
+
+[2:00–2:05]
+Let's work through the algebra step by step.
+
+[2:06–2:12]
+We start with the difference quotient — the slope of the secant line.
+
+[2:13–2:18]
+Substituting f of x equals x squared, we get: f(1+h) minus f(1), all over h.
+
+[2:19–2:25]
+f(1+h) is (1+h) squared. f(1) is just 1.
+
+[2:26–2:32]
+Expanding (1+h) squared gives us 1 + 2h + h squared.
+
+[2:33–2:38]
+Subtracting 1 from the numerator: we get 2h + h squared.
+
+[2:39–2:47]
+Now here's the key step: we can factor out h from the numerator.
+
+[2:48–2:54]
+Since h is not zero, we can cancel it. This gives us 2 + h.
+
+[2:55–3:02]
+Important: h must not be zero during this cancellation. We cancel h only because h is not zero.
+
+[3:03–3:10]
+Now, after simplification, we take the limit as h approaches zero.
+
+[3:11–3:15]
+The limit of 2 + h as h approaches 0 is simply 2.
+
+[3:16–3:20]
+Therefore, f prime of 1 equals 2. The derivative at x = 1 is 2.
+
+
+=== SCENE 5 — INTERPRETATION (3:20–4:30) ===
+
+[3:20–3:26]
+We found that the derivative of f(x) = x squared at x = 1 is 2.
+
+[3:27–3:33]
+This means the tangent line at the point (1, 1) has a slope of exactly 2.
+
+[3:34–3:40]
+Using the point-slope form: y minus 1 equals 2 times (x minus 1).
+
+[3:41–3:47]
+Simplifying: y equals 2x minus 1. This is the equation of the tangent line.
+
+[3:48–3:56]
+Geometrically, this green line just touches the parabola at point A, without crossing it nearby.
+
+[3:57–4:05]
+The slope of 2 means: for every 1 unit we move right, the curve rises by 2 units at this point.
+
+[4:06–4:14]
+This is the instantaneous rate of change — the speed of the function at that exact moment.
+
+[4:15–4:22]
+Unlike the average rate between two points, this captures the behavior at a single instant.
+
+[4:23–4:30]
+The derivative transforms a global question about change into a precise local answer.
+
+
+=== SCENE 6 — SUMMARY AND CREDITS (4:30–5:00) ===
+
+[4:30–4:36]
+Let's recap the three key ideas from this video.
+
+[4:37–4:43]
+First: a secant line connects two points on a curve, giving the average rate of change.
+
+[4:44–4:49]
+Second: the tangent line is the limiting position of the secant as the two points merge.
+
+[4:50–4:54]
+Third: the derivative gives the instantaneous rate of change — the slope at a single point.
+
+[4:55–5:00]
+Thank you for watching. This has been From Secant to Tangent: Understanding Derivatives Visually.
+
+
+=== END OF NARRATION SCRIPT ===

@@ -1,0 +1,183 @@
+1
+00:00:00,500 --> 00:00:04,000
+Imagine you're driving along a winding road.
+
+2
+00:00:04,667 --> 00:00:09,000
+Your speedometer shows your speed at this exact moment.
+
+3
+00:00:09,667 --> 00:00:15,000
+But how does mathematics capture that precise, instantaneous speed?
+
+4
+00:00:15,667 --> 00:00:21,667
+How can we find the exact slope of a curve... at just one point?
+
+5
+00:00:22,667 --> 00:00:28,333
+This is a parabola. Two points on it are connected by a straight line — a secant.
+
+6
+00:00:29,000 --> 00:00:34,667
+What happens as these two points get closer and closer together?
+
+7
+00:00:35,333 --> 00:00:40,000
+A derivative measures how a function changes at any given point.
+
+8
+00:00:40,667 --> 00:00:45,667
+Think of it as the instantaneous rate of change — the slope at a single moment.
+
+9
+00:00:46,667 --> 00:00:51,667
+A secant line passes through two points on a curve, giving the average rate of change.
+
+10
+00:00:52,333 --> 00:00:57,667
+A tangent line just touches the curve at one point, giving the instantaneous rate of change.
+
+11
+00:00:58,667 --> 00:01:04,000
+Let's explore this with one of the simplest curves: f of x equals x squared.
+
+12
+00:01:04,667 --> 00:01:10,000
+We'll see how the secant line transforms into the tangent line through limits.
+
+13
+00:01:10,333 --> 00:01:15,333
+Here's our parabola: f of x equals x squared.
+
+14
+00:01:16,000 --> 00:01:21,000
+Let's fix a point A at (1, 1) on the curve.
+
+15
+00:01:21,667 --> 00:01:27,333
+And place another point B at (1 + h, (1+h) squared), where h is a positive number.
+
+16
+00:01:28,000 --> 00:01:33,333
+The orange secant line connects A and B, with slope equal to the average rate of change.
+
+17
+00:01:34,000 --> 00:01:40,667
+Now watch what happens as h gets smaller — as B slides closer to A.
+
+18
+00:01:41,333 --> 00:01:47,333
+The secant line rotates... it's approaching a specific position.
+
+19
+00:01:48,000 --> 00:01:54,667
+That limiting position is the tangent line — shown in green. Its slope is the derivative.
+
+20
+00:01:55,333 --> 00:01:59,667
+Notice: we never let h equal zero. We observe the trend as h approaches zero.
+
+21
+00:02:00,333 --> 00:02:05,000
+Let's work through the algebra step by step.
+
+22
+00:02:05,667 --> 00:02:11,667
+We start with the difference quotient — the slope of the secant line.
+
+23
+00:02:12,667 --> 00:02:18,333
+Substituting f of x equals x squared, we get: f(1+h) minus f(1), all over h.
+
+24
+00:02:19,000 --> 00:02:25,000
+f(1+h) is (1+h) squared. f(1) is just 1.
+
+25
+00:02:26,000 --> 00:02:31,667
+Expanding (1+h) squared gives us 1 + 2h + h squared.
+
+26
+00:02:32,667 --> 00:02:38,333
+Subtracting 1 from the numerator: we get 2h + h squared.
+
+27
+00:02:39,333 --> 00:02:46,667
+Now here's the key step: we can factor out h from the numerator.
+
+28
+00:02:47,667 --> 00:02:53,333
+Since h is not zero, we can cancel it. This gives us 2 + h.
+
+29
+00:02:54,333 --> 00:03:01,667
+Important: h must not be zero during this cancellation. We cancel h only because h is not zero.
+
+30
+00:03:02,667 --> 00:03:09,333
+Now, after simplification, we take the limit as h approaches zero.
+
+31
+00:03:10,333 --> 00:03:15,000
+The limit of 2 + h as h approaches 0 is simply 2.
+
+32
+00:03:16,000 --> 00:03:19,667
+Therefore, f prime of 1 equals 2. The derivative at x = 1 is 2.
+
+33
+00:03:20,333 --> 00:03:25,667
+We found that the derivative of f(x) = x squared at x = 1 is 2.
+
+34
+00:03:26,667 --> 00:03:32,667
+This means the tangent line at the point (1, 1) has a slope of exactly 2.
+
+35
+00:03:33,667 --> 00:03:39,667
+Using the point-slope form: y minus 1 equals 2 times (x minus 1).
+
+36
+00:03:40,667 --> 00:03:47,000
+Simplifying: y equals 2x minus 1. This is the equation of the tangent line.
+
+37
+00:03:48,333 --> 00:03:55,667
+Geometrically, this green line just touches the parabola at point A, without crossing it nearby.
+
+38
+00:03:57,000 --> 00:04:05,000
+The slope of 2 means: for every 1 unit we move right, the curve rises by 2 units at this point.
+
+39
+00:04:06,000 --> 00:04:13,333
+This is the instantaneous rate of change — the speed of the function at that exact moment.
+
+40
+00:04:14,333 --> 00:04:21,667
+Unlike the average rate between two points, this captures the behavior at a single instant.
+
+41
+00:04:22,667 --> 00:04:29,667
+The derivative transforms a global question about change into a precise local answer.
+
+42
+00:04:30,333 --> 00:04:36,000
+Let's recap the three key ideas from this video.
+
+43
+00:04:36,667 --> 00:04:42,667
+First: a secant line connects two points on a curve, giving the average rate of change.
+
+44
+00:04:43,333 --> 00:04:48,667
+Second: the tangent line is the limiting position of the secant as the two points merge.
+
+45
+00:04:49,333 --> 00:04:54,000
+Third: the derivative gives the instantaneous rate of change — the slope at a single point.
+
+46
+00:04:54,667 --> 00:05:00,000
+Thank you for watching. This has been From Secant to Tangent: Understanding Derivatives Visually.
